@@ -4,8 +4,7 @@
 
 // Carregar shellcode da .bin gerada
 unsigned char shellcode[] = {
-    // coloque aqui o conteúdo de shellcode.bin gerado pelo Donut
-    // ou use fread para ler de arquivo, mas vou deixar hardcoded no exemplo
+    // conteúdo de shellcode.bin gerado pelo Donut
 };
 
 int main() {
